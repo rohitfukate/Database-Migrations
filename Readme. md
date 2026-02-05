@@ -1,0 +1,2 @@
+This project uses MongoDB Atlas, so no migrations are required.
+Collections auto-generate when the backend runs.
